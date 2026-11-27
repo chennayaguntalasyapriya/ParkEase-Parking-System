@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkEase | Parking Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">🅿️</span>
+                <span>ParkEase</span>
+            </div>
+
+            <nav>
+                <a href="#" class="nav-link active">🏠 Dashboard</a>
+                <a href="#parking-section" class="nav-link">🅿️ Parking Slots</a>
+                <a href="#vehicles-section" class="nav-link">🚗 Vehicles</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Parking Management System</p>
+                <small>Student Project</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+                <div>
+                    <h1>Parking Dashboard</h1>
+                    <p>Manage and monitor your parking space.</p>
+                </div>
+
+                <div class="admin-badge">
+                    <span>👤</span> Admin
+                </div>
+            </header>
+
+            <!-- Statistics Cards -->
+            <section class="stats">
+
+                <div class="stat-card total-card">
+                    <div class="stat-top">
+                        <span>Total Slots</span>
+                        <span class="stat-icon">🅿️</span>
+                    </div>
+                    <h2 id="totalSlots">12</h2>
+                    <p>Parking spaces</p>
+                </div>
+
+                <div class="stat-card available-card">
+                    <div class="stat-top">
+                        <span>Available</span>
+                        <span class="stat-icon">🟢</span>
+                    </div>
+                    <h2 id="availableSlots">12</h2>
+                    <p>Free parking spaces</p>
+                </div>
+
+                <div class="stat-card occupied-card">
+                    <div class="stat-top">
+                        <span>Occupied</span>
+                        <span class="stat-icon">🔴</span>
+                    </div>
+                    <h2 id="occupiedSlots">0</h2>
+                    <p>Currently parked</p>
+                </div>
+
+            </section>
+
+            <!-- Parking Slots -->
+            <section class="parking-section" id="parking-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Parking Slots</h2>
+                        <p>View the current status of parking spaces.</p>
+                    </div>
+                </div>
+
+                <div class="legend">
+                    <span><i class="green-dot"></i> Available</span>
+                    <span><i class="red-dot"></i> Occupied</span>
+                </div>
+
+                <div class="parking-grid" id="parkingGrid">
+                    <!-- Slots will be created using JavaScript -->
+                </div>
+
+            </section>
+
+            <!-- Vehicle Details -->
+            <section class="vehicles-section" id="vehicles-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Vehicle Details</h2>
+                        <p>Currently parked vehicles.</p>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="vehicleSearch" placeholder="Search by vehicle number or owner name...">
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Slot</th>
+                                <th>Vehicle Number</th>
+                                <th>Vehicle Type</th>
+                                <th>Owner Name</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="vehicleTable">
+                            <!-- Vehicle details will be created using JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="emptyMessage" class="empty-message">
+                    No vehicles are currently parked.
+                </div>
+
+            </section>
+
+            <footer>
+                <p>ParkEase &copy; 2026 | Parking Slot Booking System</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
